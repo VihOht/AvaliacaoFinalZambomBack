@@ -14,7 +14,7 @@ import org.springframework.web.server.ResponseStatusException;
 import java.util.List;
 
 @RestController
-@RequestMapping("/Eventos")
+@RequestMapping("/eventos")
 @CrossOrigin(origins = "*")
 public class EventoController {
   private static final String NAMESPACE = "https://social-insper.com/";
