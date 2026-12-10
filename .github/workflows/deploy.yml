@@ -5,8 +5,8 @@ on:
     branches: ["main"]
 
 env:
-  DOCKER_IMAGE: vihoht/pfZambom
-  CONTAINER_NAME: pfZambom
+  DOCKER_IMAGE: vihoht/pfzambom
+  CONTAINER_NAME: pfzambom
   DOCKER_USER: vihoht
 
 jobs:
